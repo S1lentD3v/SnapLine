@@ -1,4 +1,4 @@
-# Snapline 0.3.0
+# Snapline 0.5.0
 
 **Record, produce and mix music on Windows.** Snapline is a multitrack music editor. Record vocals and instruments, build beats, play instruments, add effects and export finished songs. It's made to feel simple the first time you open it, and it has the depth for real productions.
 
@@ -15,8 +15,10 @@
 
 **Making music**
 - Piano roll with note editing, quantise and a **Strum** tool (Alt+S) for realistic chords.
-- Built-in instruments, including a **Drum Machine** with 16 kits and 33 ready-made patterns (trap, pop, country and more), plus a punchy 808.
-- Play with a MIDI keyboard, or use your **computer keyboard as a piano** (on by default; Ctrl+K turns it off).
+- **Backing Track Generator**: pick one of 14 genres and a mood, and get drums, bass, chords, melodies and more, as editable MIDI that fills your whole song. Change any chord, swap instruments, lock and re-roll parts, follow your song or a melody, or match a reference recording.
+- Built-in instruments, including a **Drum Machine** with 16 kits and 33 ready-made patterns (trap, pop, country and more), plus a punchy 808. The acoustic kits play a real recorded drum kit, and Grand Piano is a real recorded grand. **Put in Song** places a pattern as a MIDI clip, so you can change the beat through the song (verse beat, fill, chorus beat...). Or arm the drum track and press Record: the beat, and any pattern changes you make live, are recorded as MIDI.
+- Play a **USB or Bluetooth MIDI keyboard**: plug it in (or pair it) any time and it's picked up within seconds. The **sustain pedal**, **pitch-bend wheel** and **mod wheel** (vibrato) work on every instrument, and they're **recorded into your MIDI clips**. See and edit them in the piano roll's Bend / Pedal / Mod lanes.
+- No MIDI keyboard? Use your **computer keyboard as a piano** (on by default; Ctrl+K turns it off).
 - Load your own **VST3 plugins** (instruments and effects).
 
 **Editing**
@@ -33,7 +35,8 @@
 - **Voice Trainer** for practising singing in tune.
 
 **Export**
-- Export the whole song as WAV, MP3 or FLAC, or every track as its own file (stems).
+- Use your own **VST3 plugins**. The **Plugin Manager** (Effects menu) shows everything installed, which folders are searched, and any plugin that failed to load.
+- Export the whole song as WAV, MP3 or FLAC, or every track as its own file (stems). A progress window shows while it works, **Open Folder** takes you straight to the file, and Snapline asks before replacing a file that's already there.
 
 ---
 
@@ -48,8 +51,8 @@
 
 ## Installing
 
-1. Unzip **Snapline-0.3.0-Setup.zip**.
-2. Run **SnaplineSetup-0.3.0.exe**.
+1. Unzip **Snapline-0.5.0-Setup.zip**.
+2. Run **SnaplineSetup-0.5.0.exe**.
 3. Click **Install**. It takes a few seconds and **doesn't need administrator rights**.
 
 Snapline then appears in your **Start menu** (and on your desktop if you left that ticked), and double-clicking a `.snapline` project opens it. A short welcome tour shows you around the first time it starts. You can replay it any time from **Help > Welcome Tour**.
@@ -80,7 +83,7 @@ Open **Settings > Apps > Installed apps**, find **Snapline** and choose **Uninst
 4. Open **Track FX & Presets** at the bottom and click **Presets**. Try *Lead Vocal Bright*.
 5. Press **Ctrl+E** to export your song.
 
-No sound? Open **Settings** (the gear at the top right) and pick your audio interface or headphones.
+No sound? Open **Settings** (the gear at the top right) and pick your audio interface or headphones. Settings also lists the MIDI keyboards Snapline can see.
 
 ---
 
